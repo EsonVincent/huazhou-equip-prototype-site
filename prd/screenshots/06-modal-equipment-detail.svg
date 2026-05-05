@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+  <rect fill="#f0f2f5" width="100%" height="100%"/>
+  <rect fill="#fff" x="80" y="40" width="1120" height="720" rx="8" stroke="#d9d9d9"/>
+  <text x="640" y="380" text-anchor="middle" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="22" fill="#1a1a1a">弹窗 · 设备详情（#equipDetailModal）</text>
+  <text x="640" y="420" text-anchor="middle" font-size="13" fill="#666">基本信息 / 相关资料 / 维修 / 保养 / 备件</text>
+</svg>

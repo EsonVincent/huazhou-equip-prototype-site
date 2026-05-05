@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect fill="#f0f2f5" width="100%" height="100%"/>
+  <text x="640" y="360" text-anchor="middle" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="26" fill="#1a1a1a">设备保养管理（#page-maintenance-info）</text>
+  <text x="640" y="400" text-anchor="middle" font-size="14" fill="#666">计时器维护 / 月度报告 / 历史 · 同原型侧栏进入</text>
+</svg>

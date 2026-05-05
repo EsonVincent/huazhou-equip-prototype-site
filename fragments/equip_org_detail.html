@@ -1,0 +1,163 @@
+              <div class="equip-org-detail">
+                <section class="equip-org-section equip-org-section--form">
+                  <h2 class="equip-org-detail-title">基本信息</h2>
+                  <div class="equip-org-form-grid">
+                    <div class="equip-org-field">
+                      <label for="equipOrgName"><span class="equip-org-req">*</span>名称</label>
+                      <input id="equipOrgName" type="text" value="手摇空压机" class="equip-org-input" />
+                    </div>
+                    <div class="equip-org-field">
+                      <label for="equipOrgQty"><span class="equip-org-req">*</span>数量</label>
+                      <input id="equipOrgQty" type="text" value="1" class="equip-org-input equip-org-input--narrow" />
+                    </div>
+                    <div class="equip-org-field equip-org-field--drawing">
+                        <span class="equip-org-label-block">图纸</span>
+                        <div class="equip-org-drawing-slot" title="上传图纸（原型）">
+                            <span class="equip-org-drawing-plus">+</span>
+                        </div>
+                    </div>
+                  </div>
+                </section>
+
+                <section class="equip-org-section">
+                  <div class="equip-org-block-head">
+                    <h2 class="equip-org-detail-title">下级机构</h2>
+                    <div class="equip-org-actions">
+                      <button type="button" class="btn equip-org-btn equip-org-btn--add">+ 新增</button>
+                      <button type="button" class="btn equip-org-btn equip-org-btn--del" id="equipOrgSubDel">删除</button>
+                      <button type="button" class="btn btn-primary equip-org-btn--save">保存</button>
+                    </div>
+                  </div>
+                  <div class="table-wrap equip-org-table-wrap">
+                    <table class="equip-org-edit-table">
+                      <thead>
+                        <tr>
+                          <th class="col-check"><input type="checkbox" aria-label="全选" id="equipOrgSubSelectAll" /></th>
+                          <th>序号</th>
+                          <th><span class="equip-org-req">*</span>编号</th>
+                          <th><span class="equip-org-req">*</span>名称</th>
+                          <th><span class="equip-org-req">*</span>数量</th>
+                          <th>来源</th>
+                          <th class="col-actions">操作</th>
+                        </tr>
+                      </thead>
+                      <tbody id="equipOrgSubBody">
+                        <tr data-sub-index="0" draggable="true">
+                          <td class="equip-org-sub-col-check"><input type="checkbox" aria-label="选择行" /></td>
+                          <td>1</td>
+                          <td><input class="equip-org-cell-input" type="text" value="2.1" /></td>
+                          <td><input class="equip-org-cell-input" type="text" value="离合器滑油冷却器" /></td>
+                          <td><input class="equip-org-cell-input equip-org-cell-input--num" type="text" value="2" /></td>
+                          <td>
+                            <select class="equip-org-cell-select">
+                              <option value="">未选择</option>
+                              <option value="purchase">采购</option>
+                            </select>
+                          </td>
+                          <td class="col-actions">
+                            <button type="button" class="btn equip-org-mini equip-org-mini--pin js-equip-org-pin">置顶</button>
+                            <button type="button" class="btn equip-org-mini equip-org-mini--up js-equip-org-move-up">上移</button>
+                            <button type="button" class="btn equip-org-mini equip-org-mini--down js-equip-org-move-down">下移</button>
+                          </td>
+                        </tr>
+                        <tr data-sub-index="1" draggable="true">
+                          <td class="equip-org-sub-col-check"><input type="checkbox" aria-label="选择行" /></td>
+                          <td>2</td>
+                          <td><input class="equip-org-cell-input" type="text" value="2.2" /></td>
+                          <td><input class="equip-org-cell-input" type="text" value="滑油滤器" /></td>
+                          <td><input class="equip-org-cell-input equip-org-cell-input--num" type="text" value="2" /></td>
+                          <td>
+                            <select class="equip-org-cell-select">
+                              <option value="">未选择</option>
+                              <option value="purchase">采购</option>
+                            </select>
+                          </td>
+                          <td class="col-actions">
+                            <button type="button" class="btn equip-org-mini equip-org-mini--pin js-equip-org-pin">置顶</button>
+                            <button type="button" class="btn equip-org-mini equip-org-mini--up js-equip-org-move-up">上移</button>
+                            <button type="button" class="btn equip-org-mini equip-org-mini--down js-equip-org-move-down">下移</button>
+                          </td>
+                        </tr>
+                        <tr data-sub-index="2" draggable="true">
+                          <td class="equip-org-sub-col-check"><input type="checkbox" aria-label="选择行" /></td>
+                          <td>3</td>
+                          <td><input class="equip-org-cell-input" type="text" value="2.3" /></td>
+                          <td><input class="equip-org-cell-input" type="text" value="液压泵" /></td>
+                          <td><input class="equip-org-cell-input equip-org-cell-input--num" type="text" value="1" /></td>
+                          <td>
+                            <select class="equip-org-cell-select">
+                              <option value="">未选择</option>
+                              <option value="purchase">采购</option>
+                            </select>
+                          </td>
+                          <td class="col-actions">
+                            <button type="button" class="btn equip-org-mini equip-org-mini--pin js-equip-org-pin">置顶</button>
+                            <button type="button" class="btn equip-org-mini equip-org-mini--up js-equip-org-move-up">上移</button>
+                            <button type="button" class="btn equip-org-mini equip-org-mini--down js-equip-org-move-down">下移</button>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <div class="equip-org-table-foot">
+                    <span>每页显示：</span>
+                    <select class="equip-org-page-size" aria-label="每页条数">
+                      <option>20</option>
+                      <option>50</option>
+                    </select>
+                    <span class="equip-org-page-hint" id="equipOrgSubPageHint">第 1 到 3 条，共 3 条</span>
+                    <span class="equip-org-page-nav">
+                      <button type="button" class="page-btn" disabled>上页</button>
+                      <button type="button" class="page-btn" disabled>下页</button>
+                    </span>
+                  </div>
+                </section>
+
+                <section class="equip-org-section">
+                  <div class="equip-org-block-head">
+                    <h2 class="equip-org-detail-title">关联备件</h2>
+                    <div class="equip-org-actions">
+                      <button type="button" class="btn equip-org-btn equip-org-btn--add">+ 选择</button>
+                      <button type="button" class="btn equip-org-btn equip-org-btn--del">删除</button>
+                      <button type="button" class="btn btn-primary equip-org-btn--save">保存</button>
+                    </div>
+                  </div>
+                  <div class="table-wrap equip-org-table-wrap">
+                    <table class="equip-org-edit-table">
+                      <thead>
+                        <tr>
+                          <th class="col-check"><input type="checkbox" aria-label="全选" disabled /></th>
+                          <th>序号</th>
+                          <th>编号</th>
+                          <th>名称</th>
+                          <th>规格型号</th>
+                          <th>单位</th>
+                          <th>类别</th>
+                          <th>机构</th>
+                          <th>更换周期</th>
+                          <th>数量</th>
+                        </tr>
+                      </thead>
+                      <tbody id="equipOrgSpareBody">
+                        <tr class="equip-org-empty-row">
+                          <td colspan="10">没有相关记录</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <div class="equip-org-table-foot">
+                    <span>每页显示：</span>
+                    <select class="equip-org-page-size" aria-label="每页条数" disabled>
+                      <option>20</option>
+                    </select>
+                    <span class="equip-org-page-hint">第 0 到 0 条，共 0 条</span>
+                    <span class="equip-org-page-nav">
+                      <button type="button" class="page-btn" disabled>上页</button>
+                      <button type="button" class="page-btn" disabled>下页</button>
+                    </span>
+                  </div>
+                </section>
+              </div>
+            </div>
+          </div>
+        </div>

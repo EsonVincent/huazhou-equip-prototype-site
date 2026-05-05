@@ -1,0 +1,35 @@
+        <!-- 设备机构维护（左侧树 + 右侧维护区，与截图一致） -->
+        <div id="page-equipment-org" class="main-page-panel" hidden>
+          <div class="card equip-page-card equip-org-page">
+            <div class="wb-tab-bar" role="tablist" aria-label="页签">
+              <span class="wb-tab" role="tab" aria-selected="false" data-mode="home">我的工作台</span>
+              <span class="wb-tab wb-tab-active" role="tab" aria-selected="true" data-mode="equipment-org">
+                <span class="js-workbench-title">设备机构维护</span>
+                <button type="button" class="js-workbench-close" aria-label="关闭页面" style="margin-left:6px; border:none; background:none; cursor:pointer; font-size:14px;">×</button>
+              </span>
+            </div>
+
+            <div class="equip-org-layout">
+              <aside class="equip-org-tree-panel" aria-label="机构树">
+                <div class="equip-org-tree-search-wrap">
+                  <label class="equip-org-tree-search" for="equipOrgTreeSearch">
+                    <span class="equip-org-tree-search-icon" aria-hidden="true">🔍</span>
+                    <input
+                      type="search"
+                      id="equipOrgTreeSearch"
+                      class="equip-org-tree-search-input"
+                      placeholder="设备名称搜索"
+                      autocomplete="off"
+                      aria-label="设备名称搜索"
+                    />
+                  </label>
+                </div>
+                <div class="equip-org-tree-scroll">
+                  <ul class="equip-org-tree" id="equipOrgTree" role="tree">
+                    <li class="equip-org-node" role="treeitem" aria-expanded="true" data-org-id="root" data-org-code="YT-TUG-01">
+                      <div class="equip-org-tree-row">
+                        <button type="button" class="equip-org-caret" aria-label="收起">−</button>
+                        <span class="equip-org-icon equip-org-icon--ship" aria-hidden="true"></span>
+                        <span class="equip-org-label">盐港拖一</span>
+                      </div>
+                      <ul class="equip-org-children" role="group">

@@ -1,0 +1,481 @@
+                            <!-- 与「主机」同级（截图） -->
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-001">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">推进离合器 (2)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-002">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">舵桨及轴系 (2)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-003">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">发电机组 (2)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-004">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">对外消防 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-005">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">SCR 系统 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-006">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">模块式中央空调系统设备 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-007">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">舷外箱式冷却器 (2)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-008">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">发电机组火星熄灭消音器 (2)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-009">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">发电机组排气膨胀节 (4)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-010">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">空压机 (2)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-011">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">应急空压机 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-012">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">辅空气瓶 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-013">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">SCR 用空气瓶 (2)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-014">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">机舱风机 (2)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-015">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">舵桨舱风机 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-016">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">设备间风机 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-017">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">厨房风机 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-018">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">监视室管道风机 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-019">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">管道风机 (3)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-020">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">排风扇 (3)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-021">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">菌形通风筒 (2)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-022">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">菌形通风筒 (3)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-023">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">舱底/压载/消防泵 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-024">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">总用泵 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-025">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">应急消防泵 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-026">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">生活污水排放泵 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-027">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">甲板机械冷却水泵 (2)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-028">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">油污水驳岸泵 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-029">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">空调冷凝水泵 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-030">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">喷射泵 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-031">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">可移动式潜水电泵 (2)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-032">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">燃油输送泵 (2)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-033">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">污油泵 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-034">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">生活污水处理装置 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-035">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">油污水处理装置 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-036">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">变频供水装置（柜体食品级）（1）</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-037">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">全自动电热水器 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-038">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">机舱手动行车 (2)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-039">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">手拉起动葫芦 (2)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-040">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">台式钻床 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-041">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">砂轮机 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-042">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">气阀研磨机 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-043">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">台钳 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-044">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">钳工工作台 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-045">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">主机高温水膨胀水箱 (2)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-046">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">主机低温水膨胀水箱 (2)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-047">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">主机滑油储存柜 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-048">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">磁性双色液位计 (7)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-049">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">表盘液位计 (2)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-050">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">可移动弹性吊架 (4)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-051">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">可移动弹性吊架 (30)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-052">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">海水、淡水系统以及舷外阀</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-053">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">空气管头 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-054">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">40%尿素溶液 (28)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-055">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">机舱舵桨舱设备间花铁板 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-056">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">电力系统 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-057">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">通信导航系统 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-058">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">内通及报警系统 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-059">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">船舶能效综合监测系统 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>
+                            <li class="equip-org-node is-collapsed" role="treeitem" aria-expanded="false" data-org-id="sib-060">
+                              <div class="equip-org-tree-row">
+                                <button type="button" class="equip-org-caret" aria-label="展开">+</button>
+                                <span class="equip-org-icon equip-org-icon--unit" aria-hidden="true"></span>
+                                <span class="equip-org-label">照明及航行信号灯 (1)</span>
+                              </div>
+                              <ul class="equip-org-children" role="group"></ul>
+                            </li>

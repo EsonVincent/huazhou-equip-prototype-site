@@ -1,0 +1,5 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect fill="#f0f2f5" width="100%" height="100%"/>
+  <text x="640" y="360" text-anchor="middle" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="26" fill="#1a1a1a">设备信息 · 设施列表</text>
+  <text x="640" y="400" text-anchor="middle" font-size="14" fill="#666">同列结构，无左侧树，设施编号 FS 前缀</text>
+</svg>
